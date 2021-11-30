@@ -1,0 +1,31 @@
+객체를 생성할 때 자동으로 호출되는 함수를 말한다.
+
+Form of declaring constructor
+``Name of Class``(``Arguments of Class``)
+
+The role of constructor is just initialize the object.
+So constructor doesn't have return value.
+It means, when we declare constructor, we don't need to write the type of return value in front of ``name of class``
+
+Let's assume, there is Date class and we want to make the instance of date class name is day.
+
+### Implicit method of using constructor
+``` c++
+Date day(2001, 1, 1)
+```
+### Explicit method of using constructor
+``` C++
+Date day = Date(2001, 1 ,1)
+```
+Many people prefer using implicit method.
+
+### Default Constructor
+- If user doesn't declare any constructor, compiler add it autonomically.
+- If there is even one constructor, compiler doesn't make default constructor.
+- Also, user can make default constructor personally.
+#### Method of Calling Default Constructor
+``` C++
+Date day; // Perfect
+Date day(); // Wrong, this line declare function, name is day and the type of return value is Date class.
+```
+We can initialize instance with various method by applying overloading to constructor.
