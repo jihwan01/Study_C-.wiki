@@ -48,3 +48,6 @@ That instance is on ``heap``.
    
 But if you make instance with __Second__ Methods, that instance disappear in memory when function finish.   
 That instance is on ``stack``.   
+
+## Difference of ``new`` and ``malloc``
+``new``와 ``malloc`` 모두 동적으로 메모리를 할당하지만, ``new`` keyword만 자동으로 생성자도 호출해준다는 점이 다르다.
