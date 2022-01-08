@@ -30,16 +30,45 @@ Date day(); // Wrong, this line declare function, name is day and the type of re
 ```
 We can initialize instance with various method by applying overloading to constructor.
 
+### ``Initialize List`` of Constructor
+We can make constructor more intuitively.
+Without initialize list
+``` C++
+Class Student {
+    int x,y,z;
+
+    Student(int _x, _y);
+}
+
+Student::Student(int _x, _y){
+    x = _x;
+    y = _y;
+    z = 0;
+}
+```
+With initialize list
+``` C++
+Class Student {
+    int x,y,z;
+
+    Student(int _x, _y);
+}
+
+Student::Student(int _x, _y) :
+    x(_x), y(_y), z(0) {}
+```
+With ``Initialize list`` code looks more intuitive.
+
 ### Two Methods Of Making Instance of Class
 Let's assume there is a class 'Person'
 #### First Methods
 Using ``New`` Keywords
-```
+``` C++
 Person *person = new person();
 ```
 #### Second Methods
 Without ``New`` Keywords
-```
+``` C++
 Person person = Person();
 ```
 #### Difference Between above Two Methods
