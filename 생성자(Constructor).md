@@ -49,5 +49,22 @@ That instance is on ``heap``.
 But if you make instance with __Second__ Methods, that instance disappear in memory when function finish.   
 That instance is on ``stack``.   
 
-## Difference of ``new`` and ``malloc``
+### Difference of ``new`` and ``malloc``
 ``new``와 ``malloc`` 모두 동적으로 메모리를 할당하지만, ``new`` keyword만 자동으로 생성자도 호출해준다는 점이 다르다.
+
+### Copy Constructor
+Before study copy constructor, we need to know about the difference of ``deep copy`` and ``shallow copy``
+
+``Deep Copy`` : __Allocate new memory space__ and copy data.   
+``Shallow Copy`` : Just copy data __without__ allocating new memory space   
+   
+Default Copy Constructor copy class using shallow copy way.   
+It is risk-prone.   
+Why? -> Let's think the class has member variable(name) which memory is dynamic allocated on heap.   
+And we copy it by shallow copy way.   
+Variable ``Name`` of the instance and copied instance will point same address.   
+So if we free copied instance, the memory that is pointed by variable ``name`` is also freed.   
+Then the variable ``name`` of original instance points trash data. It makes terrible error.   
+
+So we need to make new copy constructor that using deep copy way.   
+In fact, compiler finds this mistake and makes run-time error. 
