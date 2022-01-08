@@ -29,3 +29,22 @@ Date day; // Perfect
 Date day(); // Wrong, this line declare function, name is day and the type of return value is Date class.
 ```
 We can initialize instance with various method by applying overloading to constructor.
+
+### Two Methods Of Making Instance of Class
+Let's assume there is a class 'Person'
+#### First Methods
+Using ``New`` Keywords
+```
+Person *person = new person();
+```
+#### Second Methods
+Without ``New`` Keywords
+```
+Person person = Person();
+```
+#### Difference Between above Two Methods
+If you make instance with __First__ Methods, that instance exist in memory until you free it with ``delete`` keyword.   
+That instance is on ``heap``.   
+   
+But if you make instance with __Second__ Methods, that instance disappear in memory when function finish.   
+That instance is on ``stack``.   
