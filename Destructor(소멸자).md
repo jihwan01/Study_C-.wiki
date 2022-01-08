@@ -1,6 +1,3 @@
-## Difference of ``new`` and ``malloc``
-``new``와 ``malloc`` 모두 동적으로 메모리를 할당하지만, ``new`` keyword만 자동으로 생성자도 호출해준다는 점이 다르다.
-
 ## Destructor(소멸자)
 소멸자는 어떻게 만들 수 있을까.   
 class의 이름 앞에 ``~``를 붙임으로서 선언한다.   
