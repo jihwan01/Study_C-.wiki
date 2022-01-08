@@ -58,7 +58,14 @@ Student::Student(int _x, _y) :
     x(_x), y(_y), z(0) {}
 ```
 With ``Initialize list`` code looks more intuitive.
+Also there is other very important reason.
 
+#### Using Constant & Reference Variable by Member Variable of Class
+Constant & Reference variables must declare and initialize at the same time.
+By using initialize list we can construct and initialize the member variables at the same time.
+In fact, Without initialize list, class initialize member variables after constructing  the class
+So we must make constructor with initialize list to use constant & reference variable by member variable of class.
+ 
 ### Two Methods Of Making Instance of Class
 Let's assume there is a class 'Person'
 #### First Methods
