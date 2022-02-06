@@ -31,7 +31,7 @@ Date day(); // Wrong, this line declare function, name is day and the type of re
 We can initialize instance with various method by applying overloading to constructor.
 
 ### ``Initialize List`` of Constructor
-We can make constructor more intuitively.
+We can make constructor more intuitively.   
 Without initialize list
 ``` C++
 Class Student {
@@ -60,7 +60,17 @@ Student::Student(int _x, _y) :
 With ``Initialize list`` code looks more intuitive.
 Also there is other very important reason.
 
-#### Using Constant & Reference Variable by Member Variable of Class
+#### 1. The amount of work
+``With`` initialize list
+- Computer make and initialize member variables at the same time.
+- Just call copy constructor.
+
+``Without`` initialize list
+- Computer make class instance and initialize member variable.
+- Call default constructor first, and allocate the value to member variable.
+  - Do more things!
+
+#### 2. For Using Constant & Reference Variable by Member Variable of Class
 Constant & Reference variables must declare and initialize at the same time.
 By using initialize list we can construct and initialize the member variables at the same time.
 In fact, Without initialize list, class initialize member variables after constructing  the class
